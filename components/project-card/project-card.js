@@ -1,5 +1,5 @@
 export function renderProjectCards(projects) {
-  return projects.map(p => `<article class="project-card" data-project-id="${p.id}" tabindex="0" role="button" aria-label="Ver ${p.title}"><div class="project-thumb" style="${p.color ? `background:${p.color}` : ""}"><span class="eyebrow">PROJECT / ${String(p.id).padStart(3,"0")}</span></div><div class="project-info"><div><strong>${escapeHTML(p.title)}</strong><small>${escapeHTML(p.category)} · ${p.year}</small></div><span class="project-arrow">↗</span></div></article>`).join("");
+  return projects.map(p => `<article class="project-card" data-project-id="${p.id}" tabindex="0" role="button" aria-label="Ver ${p.title}"><div class="project-thumb" style="${p.color ? `background:${p.color}` : ""}"><span class="eyebrow">PROJECT / ${String(p.id).padStart(3, "0")}</span></div><div class="project-info"><div><strong>${escapeHTML(p.title)}</strong><small>${escapeHTML(p.category)} · ${p.year}</small></div><span class="project-arrow">↗</span></div></article>`).join("");
 }
 export function openProjectModal(project) {
   if (!project) return;
@@ -9,4 +9,4 @@ export function openProjectModal(project) {
     if (e.target.matches("[data-project-close]") || e.target.matches("[data-project-backdrop]")) { root.innerHTML = ""; root.removeEventListener("click", handler); }
   });
 }
-function escapeHTML(value="") { return String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function escapeHTML(value = "") { return String(value).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }

@@ -15,7 +15,7 @@ export function initAnimations() {
     item.style.transition = "opacity .6s ease, transform .6s ease";
     observer.observe(item);
   });
-  document.addEventListener("animationend", () => {}, { once:true });
+  document.addEventListener("animationend", () => { }, { once: true });
   const style = document.createElement("style");
   style.textContent = ".is-visible{opacity:1!important;transform:translateY(0)!important}";
   document.head.append(style);

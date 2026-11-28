@@ -37,7 +37,7 @@ function dockPlayerAtFooter(player, footer) {
       player.style.top = "";
     }
   };
-  window.addEventListener("scroll", update, {passive:true});
+  window.addEventListener("scroll", update, { passive: true });
   window.addEventListener("resize", update);
   update();
 }
