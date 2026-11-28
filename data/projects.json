@@ -1,65 +1,55 @@
 [
   {
     "id": 1,
-    "title": "Estudio visual 001",
+    "title": "Renders de callejon",
     "category": "Arte digital",
-    "description": "Proyecto demostrativo para mostrar una exploración de formas, composición y color. Sustituye este texto por la descripción de tu obra.",
+    "description": "Exploracion de iluminacion",
     "year": 2026,
-    "thumbnail": "/assets/images/project-01.jpg",
+    "thumbnail": "https://auwxjdwemgbitqdlpwhe.supabase.co/storage/v1/object/public/Proyectos/Render6Calle.png",
     "featured": true,
-    "url": "#",
+    "url": "",
     "color": "linear-gradient(135deg,#39223b,#171b2d)"
   },
   {
     "id": 2,
-    "title": "Sistema gráfico experimental",
+    "title": "Presentacion de marca",
     "category": "Diseño gráfico",
-    "description": "Placeholder para un proyecto de identidad visual, dirección de arte o diseño editorial.",
-    "year": 2026,
-    "thumbnail": "/assets/images/project-02.jpg",
+    "description": "Un proyecto de identidad visual para una marca de globos.",
+    "year": 2023,
+    "thumbnail": "https://auwxjdwemgbitqdlpwhe.supabase.co/storage/v1/object/public/Proyectos/Puffer_Ballons.pdf",
     "featured": false,
-    "url": "#",
+    "url": "",
     "color": "linear-gradient(135deg,#172b3b,#47202d)"
   },
   {
     "id": 3,
-    "title": "Exploración de personaje",
+    "title": "Concept art de Alexander",
     "category": "Ilustración",
-    "description": "Placeholder para ilustración, concept art o desarrollo de personajes.",
+    "description": "Personaje para un historia que se esta haciendo aun para un comic",
     "year": 2025,
-    "thumbnail": "/assets/images/project-03.jpg",
+    "thumbnail": "https://auwxjdwemgbitqdlpwhe.supabase.co/storage/v1/object/public/Proyectos/Alexander.png",
     "featured": false,
-    "url": "#",
+    "url": "",
     "color": "linear-gradient(135deg,#251d3d,#4a2026)"
   },
   {
     "id": 4,
-    "title": "Movimiento / Loop",
+    "title": "Animacion de un pescado",
     "category": "Animación",
-    "description": "Placeholder para una pieza animada o experimento de motion design.",
-    "year": 2025,
-    "thumbnail": "/assets/images/project-04.jpg",
+    "description": "Pescado que se animo con un rig prehecho, solo se usaron los rigs ya establecidos",
+    "year": 2024,
+    "thumbnail": "https://auwxjdwemgbitqdlpwhe.supabase.co/storage/v1/object/public/Proyectos/PezAnimacion.avi",
     "featured": false,
-    "url": "#"
+    "url": ""
   },
   {
     "id": 5,
-    "title": "Mundo interactivo",
+    "title": "Arte echo para SwipeBlade",
     "category": "Arte para videojuegos",
-    "description": "Placeholder para arte, escenarios o recursos visuales para videojuegos.",
-    "year": 2025,
-    "thumbnail": "/assets/images/project-05.jpg",
+    "description": "Arte y modelado echo para SwipeBlade.",
+    "year": 2026,
+    "thumbnail": "https://auwxjdwemgbitqdlpwhe.supabase.co/storage/v1/object/public/Proyectos/SwipeBladeAssets.png",
     "featured": false,
-    "url": "#"
-  },
-  {
-    "id": 6,
-    "title": "Archivo multimedia",
-    "category": "Multimedia",
-    "description": "Placeholder para un proyecto que combina distintas disciplinas creativas.",
-    "year": 2024,
-    "thumbnail": "/assets/images/project-06.jpg",
-    "featured": false,
-    "url": "#"
+    "url": "https://disdem.itch.io/swipeblade"
   }
 ]

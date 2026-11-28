@@ -389,3 +389,128 @@
         padding-bottom: 140px
     }
 }
+
+/* Persistent playlist controls and responsive embed */
+.music-player {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) auto;
+    gap: 12px;
+}
+
+.track-text {
+    min-width: 0;
+}
+
+.player-center {
+    grid-template-columns: 36px minmax(0, 1fr) 36px;
+    gap: 8px;
+    min-width: 0;
+}
+
+.skip-track {
+    width: 36px;
+    height: 42px;
+    border: 1px solid #57414c;
+    background: #211b20;
+    color: #fff;
+    cursor: pointer;
+}
+
+.skip-track:hover,
+.skip-track:focus-visible {
+    background: #b8173d;
+}
+
+.skip-track:disabled {
+    opacity: .35;
+    cursor: default;
+}
+
+.bandcamp-slot {
+    min-width: 0;
+    overflow: hidden;
+}
+
+.bandcamp-slot iframe {
+    display: block;
+    width: 100%;
+    height: 42px;
+    border: 0;
+}
+
+.track-count {
+    display: block;
+    color: #998b93;
+    text-align: right;
+    margin-bottom: 4px;
+}
+
+@media(max-width:760px) {
+    .music-player {
+        grid-template-columns: minmax(0, 1fr) auto;
+    }
+
+    .player-center {
+        grid-column: 1/-1;
+        grid-row: 2;
+    }
+}
+
+.project-thumb.has-media::before {
+    display: none;
+}
+
+.project-thumb.has-media,
+.feature-art.has-media,
+.project-modal-art.has-media {
+    position: relative;
+    overflow: hidden;
+}
+
+.project-media {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+img.project-media {
+    object-fit: cover;
+    position: absolute;
+    inset: 0;
+}
+
+.project-modal-art.has-media {
+    height: min(55vh, 520px);
+}
+
+.project-modal-art img.project-media {
+    object-fit: contain;
+}
+
+.pdf-media span.project-media {
+    display: grid;
+    place-items: center;
+    font: 14px 'DM Mono', monospace;
+}
+
+/* Multimedia compartida */
+.project-thumb video.project-media,
+.feature-art video.project-media {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+}
+
+.project-modal-art video.project-media {
+    object-fit: contain;
+    background: #111;
+}
+
+.bandcamp-slot audio {
+    width: 100%;
+    height: 42px;
+    display: block;
+}

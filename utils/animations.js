@@ -1,5 +1,5 @@
-export function initAnimations() {
-  const items = document.querySelectorAll(".project-card, .brand-item, .manifesto");
+export function initAnimations(root = document) {
+  const items = root.querySelectorAll(".project-card, .brand-item, .manifesto");
   if (!("IntersectionObserver" in window)) return;
   const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {

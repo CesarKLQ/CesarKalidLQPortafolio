@@ -1,6 +1,6 @@
 import { apiGet } from "./api.js";
 async function localJSON(file) {
-  const response = await fetch(new URL(`../data/${file}`, import.meta.url));
+  const response = await fetch(new URL(`../data/${file}`, import.meta.url), { cache: "no-store" });
   if (!response.ok) throw new Error(`No se pudo cargar ${file}`);
   return response.json();
 }

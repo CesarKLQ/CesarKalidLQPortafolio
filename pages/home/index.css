@@ -457,8 +457,9 @@ h2 {
 
 .brand-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    border: 1px solid #40323a;
+    grid-template-columns: repeat(auto-fit,
+            minmax(min(100%, 190px), 1fr));
+    gap: 1px;
 }
 
 .brand-item {
@@ -504,17 +505,7 @@ h2 {
         flex-wrap: wrap
     }
 
-    .brand-grid {
-        grid-template-columns: repeat(2, 1fr)
-    }
 
-    .brand-item:nth-child(2) {
-        border-right: 0
-    }
-
-    .brand-item:nth-child(-n+2) {
-        border-bottom: 1px solid #40323a
-    }
 }
 
 @media(max-width:520px) {
@@ -568,4 +559,13 @@ h2 {
         scroll-behavior: auto !important;
         transition: none !important
     }
+}
+
+.brand-item,
+.brand-item:last-child {
+    border: 1px solid #40323a;
+}
+
+.project-thumb.has-media::before {
+    display: none;
 }

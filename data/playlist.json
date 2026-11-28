@@ -1,14 +1,56 @@
 [
   {
-    "title": "Selección Bandcamp 01",
-    "artist": "Artista / Banda 01",
-    "bandcampUrl": "https://bandcamp.com",
-    "embedUrl": ""
+    "title": "Fukaona Girl",
+    "artist": "STOMACH BOOK",
+    "bandcampUrl": "https://stomachbook.bandcamp.com/track/fukouna-girl-2",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/album=664076388/size=small/bgcol=ffffff/linkcol=0687f5/track=228530076/transparent=true/"
   },
   {
-    "title": "Selección Bandcamp 02",
-    "artist": "Artista / Banda 02",
-    "bandcampUrl": "https://bandcamp.com",
-    "embedUrl": ""
+    "title": "DEVIL NOBODY",
+    "artist": "STOMACH BOOK feat. zombAe",
+    "bandcampUrl": "https://stomachbook.bandcamp.com/track/devil-nobody-feat-zombae-from-rural-internet",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/track=157734032/size=small/bgcol=ffffff/linkcol=0687f5/transparent=true/"
+  },
+  {
+    "title": "Animals",
+    "artist": "STOMACH BOOK",
+    "bandcampUrl": "https://stomachbook.bandcamp.com/track/animals",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/track=3917251578/size=small/bgcol=ffffff/linkcol=0687f5/transparent=true/"
+  },
+  {
+    "title": "Magfest",
+    "artist": "Femtanyl",
+    "bandcampUrl": "https://femtanyl.bandcamp.com/track/magfest",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/track=124356756/size=small/bgcol=ffffff/linkcol=0687f5/transparent=true/"
+  },
+  {
+    "title": "LOTTERY",
+    "artist": "Femtanyl",
+    "bandcampUrl": "https://femtanyl.bandcamp.com/track/lottery",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/track=782850844/size=small/bgcol=ffffff/linkcol=0687f5/transparent=true/"
+  },
+  {
+    "title": "IS THIS IT",
+    "artist": "Femtanyl",
+    "bandcampUrl": "https://femtanyl.bandcamp.com/track/is-this-it",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/album=2432525032/size=small/bgcol=ffffff/linkcol=0687f5/track=2612947324/transparent=true/"
+  },
+  {
+    "title": "pillow.",
+    "artist": "shteppi",
+    "bandcampUrl": "https://shteppi.bandcamp.com/track/pillow",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/album=1822228598/size=small/bgcol=ffffff/linkcol=0687f5/track=2277539591/transparent=true/"
+  },
+  {
+    "title": "it's only a matter of time before its over anyway.",
+    "artist": "shteppi",
+    "bandcampUrl": "https://shteppi.bandcamp.com/track/its-only-a-matter-of-time-before-its-over-anyway",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/album=4191735412/size=small/bgcol=ffffff/linkcol=0687f5/track=3796794248/transparent=true/"
+  },
+  {
+    "title": "hopeless romantic.",
+    "artist": "shteppi",
+    "bandcampUrl": "https://shteppi.bandcamp.com/track/hopeless-romantic",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/album=4191735412/size=small/bgcol=ffffff/linkcol=0687f5/track=458373695/transparent=true/"
   }
 ]

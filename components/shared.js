@@ -24,7 +24,7 @@ export async function mountSharedUI() {
   }
   mountContactModal();
 }
-function dockPlayerAtFooter(player, footer) {
+export function dockPlayerAtFooter(player, footer) {
   if (!footer) return;
   const update = () => {
     const rect = footer.getBoundingClientRect();
@@ -39,6 +39,8 @@ function dockPlayerAtFooter(player, footer) {
   };
   window.addEventListener("scroll", update, { passive: true });
   window.addEventListener("resize", update);
+  new ResizeObserver(update).observe(document.body);
+  window.addEventListener("portfolio:navigate", update);
   update();
 }
 function mountContactModal() {

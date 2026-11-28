@@ -1,29 +1,30 @@
 export function initMusicPlayer(root, tracks) {
-  const list = tracks || [];
+  const list = Array.isArray(tracks) ? tracks : [];
   let current = 0;
-  root.innerHTML = `<div class="track-meta"><div class="track-cover">♫</div><div><strong id="player-title">Bandcamp selection</strong><small id="player-artist">Selecciona una pista</small></div></div><div class="player-center" id="player-center"><div class="player-controls"><button data-prev aria-label="Anterior">|◀</button><button class="play-button" data-play aria-label="Abrir pista en Bandcamp">↗</button><button data-next aria-label="Siguiente">▶|</button></div><div class="progress-wrap"><span>Bandcamp</span><span>PLAYER</span></div></div><div class="player-extra"><a id="bandcamp-link" href="https://bandcamp.com" target="_blank" rel="noreferrer">OPEN BANDCAMP ↗</a></div>`;
-  const title = root.querySelector("#player-title"), artist = root.querySelector("#player-artist"), link = root.querySelector("#bandcamp-link"), play = root.querySelector("[data-play]");
+  root.innerHTML = `<div class="track-meta"><div class="track-cover">♫</div><div class="track-text" aria-live="polite"><strong id="player-title"></strong><small id="player-artist"></small></div></div><div class="player-center"><button class="skip-track" data-prev aria-label="Canción anterior" title="Anterior">|◀</button><div class="bandcamp-slot"></div><button class="skip-track" data-next aria-label="Canción siguiente" title="Siguiente">▶|</button></div><div class="player-extra"><small class="track-count"></small><a id="bandcamp-link" target="_blank" rel="noopener noreferrer">OPEN BANDCAMP ↗</a></div>`;
+  const q = s => root.querySelector(s);
+  const slot = q('.bandcamp-slot');
   function selectTrack(index) {
     if (!list.length) return;
     current = (index + list.length) % list.length;
     const track = list[current];
-    title.textContent = track.title;
-    artist.textContent = track.artist;
-    link.href = track.bandcampUrl || "https://bandcamp.com";
-    const center = root.querySelector("#player-center");
+    q('#player-title').textContent = track.title;
+    q('#player-artist').textContent = track.artist;
+    q('.track-count').textContent = `${current + 1} / ${list.length}`;
+    q('#bandcamp-link').href = track.bandcampUrl || 'https://bandcamp.com';
+    slot.replaceChildren();
     if (track.embedUrl) {
-      center.innerHTML = `<iframe title="Reproductor Bandcamp: ${String(track.title).replace(/"/g, "&quot;")}" src="${track.embedUrl}" style="width:100%;height:42px;border:0;background:transparent" loading="lazy" allow="autoplay"></iframe>`;
-    } else {
-      center.innerHTML = `<div class="player-controls"><button data-prev aria-label="Anterior">|◀</button><button class="play-button" data-play aria-label="Abrir pista en Bandcamp">↗</button><button data-next aria-label="Siguiente">▶|</button></div><div class="progress-wrap"><span>Bandcamp</span><span>PLAYER</span></div>`;
-      center.querySelector("[data-prev]").addEventListener("click", () => selectTrack(current - 1));
-      center.querySelector("[data-next]").addEventListener("click", () => selectTrack(current + 1));
-      center.querySelector("[data-play]").addEventListener("click", () => window.open(track.bandcampUrl || "https://bandcamp.com", "_blank", "noopener"));
-    }
-    play.title = track.embedUrl ? "Reproductor oficial de Bandcamp" : "Abrir pista en Bandcamp";
+      const frame = document.createElement('iframe');
+      frame.title = `Bandcamp: ${track.title}`;
+      frame.src = track.embedUrl;
+      frame.allow = 'autoplay';
+      slot.append(frame);
+    } else { slot.textContent = 'Escuchar en Bandcamp ↗'; }
   }
-  root.querySelector("[data-prev]").addEventListener("click", () => selectTrack(current - 1));
-  root.querySelector("[data-next]").addEventListener("click", () => selectTrack(current + 1));
-  play.addEventListener("click", () => window.open(list[current]?.bandcampUrl || "https://bandcamp.com", "_blank", "noopener"));
+  q('[data-prev]').onclick = () => selectTrack(current - 1);
+  q('[data-next]').onclick = () => selectTrack(current + 1);
+  root.querySelectorAll('.skip-track').forEach(b => b.disabled = list.length < 2);
   if (list.length) selectTrack(0);
-  else { title.textContent = "Añade música en playlist.json"; artist.textContent = "Bandcamp · configuración pendiente"; }
+  else { q('#player-title').textContent = 'Sin canciones'; slot.textContent = 'Configura playlist.json'; q('#bandcamp-link').hidden = true; }
 }
+

@@ -1,20 +1,20 @@
 [
   {
-    "name": "Artista / Banda 01",
-    "description": "Perfil temporal. Sustituye el nombre, descripción y enlace por un artista real de tu selección.",
-    "bandcampUrl": "https://bandcamp.com",
+    "name": "Shteppi",
+    "description": "Artista que suelo escuchar diariamente, sonido algo experimental pero tranquiñlo, un disco/album tranquilo para empezar a escucharla seria This weird girl likes rain para algo tranquilo.",
+    "bandcampUrl": "https://shteppi.bandcamp.com",
     "symbol": "♫"
   },
   {
-    "name": "Artista / Banda 02",
-    "description": "Puedes añadir contexto, género musical y una breve nota sobre por qué forma parte de tu playlist.",
-    "bandcampUrl": "https://bandcamp.com",
+    "name": "Femtanyl",
+    "description": "Diria que mi artista gritona favorita, sonido rapido y muy fueret y experimental, si quieren un disco/album para escucharlo seria Man bites dog.",
+    "bandcampUrl": "https://femtanyl.bandcamp.com",
     "symbol": "✳"
   },
   {
-    "name": "Artista / Banda 03",
-    "description": "Enlace de ejemplo a Bandcamp. Reemplázalo por el perfil oficial correspondiente.",
-    "bandcampUrl": "https://bandcamp.com",
+    "name": "Stomach book",
+    "description": "Artista mas de rock pero sin dejar de ser experimenta, si te gustan los generos mas parecidos al rock este sera una artista interesante, cualquier disco/album es bueno, amo DEVIL NOBODY.",
+    "bandcampUrl": "stomachbook.bandcamp.com",
     "symbol": "◉"
   }
 ]
