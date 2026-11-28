@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Artista / Banda 01",
+    "description": "Perfil temporal. Sustituye el nombre, descripción y enlace por un artista real de tu selección.",
+    "bandcampUrl": "https://bandcamp.com",
+    "symbol": "♫"
+  },
+  {
+    "name": "Artista / Banda 02",
+    "description": "Puedes añadir contexto, género musical y una breve nota sobre por qué forma parte de tu playlist.",
+    "bandcampUrl": "https://bandcamp.com",
+    "symbol": "✳"
+  },
+  {
+    "name": "Artista / Banda 03",
+    "description": "Enlace de ejemplo a Bandcamp. Reemplázalo por el perfil oficial correspondiente.",
+    "bandcampUrl": "https://bandcamp.com",
+    "symbol": "◉"
+  }
+]

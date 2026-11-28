@@ -1,0 +1,1 @@
+Coloca aquí imágenes, iconos, tipografías y audio propios. Los proyectos actuales usan arte CSS de placeholder.

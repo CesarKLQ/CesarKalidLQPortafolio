@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "title": "Estudio visual 001",
+    "category": "Arte digital",
+    "description": "Proyecto demostrativo para mostrar una exploración de formas, composición y color. Sustituye este texto por la descripción de tu obra.",
+    "year": 2026,
+    "thumbnail": "/assets/images/project-01.jpg",
+    "featured": true,
+    "url": "#",
+    "color": "linear-gradient(135deg,#39223b,#171b2d)"
+  },
+  {
+    "id": 2,
+    "title": "Sistema gráfico experimental",
+    "category": "Diseño gráfico",
+    "description": "Placeholder para un proyecto de identidad visual, dirección de arte o diseño editorial.",
+    "year": 2026,
+    "thumbnail": "/assets/images/project-02.jpg",
+    "featured": false,
+    "url": "#",
+    "color": "linear-gradient(135deg,#172b3b,#47202d)"
+  },
+  {
+    "id": 3,
+    "title": "Exploración de personaje",
+    "category": "Ilustración",
+    "description": "Placeholder para ilustración, concept art o desarrollo de personajes.",
+    "year": 2025,
+    "thumbnail": "/assets/images/project-03.jpg",
+    "featured": false,
+    "url": "#",
+    "color": "linear-gradient(135deg,#251d3d,#4a2026)"
+  },
+  {
+    "id": 4,
+    "title": "Movimiento / Loop",
+    "category": "Animación",
+    "description": "Placeholder para una pieza animada o experimento de motion design.",
+    "year": 2025,
+    "thumbnail": "/assets/images/project-04.jpg",
+    "featured": false,
+    "url": "#"
+  },
+  {
+    "id": 5,
+    "title": "Mundo interactivo",
+    "category": "Arte para videojuegos",
+    "description": "Placeholder para arte, escenarios o recursos visuales para videojuegos.",
+    "year": 2025,
+    "thumbnail": "/assets/images/project-05.jpg",
+    "featured": false,
+    "url": "#"
+  },
+  {
+    "id": 6,
+    "title": "Archivo multimedia",
+    "category": "Multimedia",
+    "description": "Placeholder para un proyecto que combina distintas disciplinas creativas.",
+    "year": 2024,
+    "thumbnail": "/assets/images/project-06.jpg",
+    "featured": false,
+    "url": "#"
+  }
+]
