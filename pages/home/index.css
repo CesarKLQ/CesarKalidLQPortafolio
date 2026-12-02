@@ -127,27 +127,23 @@ button {
 }
 
 .logo-mark {
+    display: block;
     width: 56px;
-    fill: none;
-    stroke: #ff2434;
-    stroke-width: 5;
-    stroke-linejoin: bevel;
+    height: 56px;
+    object-fit: contain;
+    flex-shrink: 0;
+    animation: logo-reveal 1.2s ease-out both;
 }
 
-.logo-path {
-    stroke-dasharray: 260;
-    stroke-dashoffset: 260;
-    animation: draw-logo 2s .2s ease forwards;
-}
+@keyframes logo-reveal {
+    from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.85);
+    }
 
-.logo-path-alt {
-    opacity: .5;
-    animation-delay: .55s;
-}
-
-@keyframes draw-logo {
     to {
-        stroke-dashoffset: 0;
+        opacity: 1;
+        transform: translateY(0) scale(1);
     }
 }
 
@@ -545,7 +541,7 @@ h2 {
     }
 
     .manifesto {
-        padding: 65px 0 90px
+        padding: 65px 0 180px
     }
 }
 
@@ -568,4 +564,10 @@ h2 {
 
 .project-thumb.has-media::before {
     display: none;
+}
+
+@media (max-width: 760px) {
+    .manifesto {
+        padding-bottom: calc(var(--music-player-height, 140px) + 32px);
+    }
 }

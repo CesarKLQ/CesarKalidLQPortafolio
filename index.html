@@ -1,18 +1,23 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portafolio de artista multidisciplinario. Ilustración, diseño, arte digital y proyectos multimedia.">
+  <meta name="description"
+    content="Portafolio de artista multidisciplinario. Ilustración, diseño, arte digital y proyectos multimedia.">
   <meta name="theme-color" content="#171316">
   <title>Portafolio de Cesar</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="components/components.css">
   <link rel="stylesheet" href="pages/home/index.css">
   <script type="module" src="router.js"></script>
 </head>
+
 <body data-page="home">
   <div class="ambient-bg" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
   <header id="site-header"></header>
@@ -21,14 +26,12 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="status-dot"></span> PORTAFOLIO DIGITAL / 2026</p>
         <div class="hero-logo" aria-label="Identidad temporal">
-          <svg class="logo-mark" viewBox="0 0 88 88" role="img" aria-label="Logotipo temporal">
-            <path class="logo-path" d="M12 12H76V28H28V40H66V56H28V76H12Z"/>
-            <path class="logo-path logo-path-alt" d="M43 12L76 76H58L43 46L28 76H12Z"/>
-          </svg>
+          <img class="logo-mark" src="./assets/icons/favicon.svg" alt="Logotipo de Cesar Kalid">
           <span class="logo-word">Cesar<span>_</span>Kalid</span>
         </div>
         <h1>Un espacio para<br><span class="accent-text">crear sin límites.</span></h1>
-        <p class="hero-description">Artista multidisciplinario explorando ideas a través de imágenes, diseño y experiencias digitales. Este espacio reúne procesos, experimentos y proyectos.</p>
+        <p class="hero-description">Artista multidisciplinario explorando ideas a través de imágenes, diseño y
+          experiencias digitales. Este espacio reúne procesos, experimentos y proyectos.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#trabajo">Explorar trabajo <span>↗</span></a>
           <button class="button button-ghost" data-contact-open>Contactar</button>
@@ -36,30 +39,47 @@
         <div class="hero-meta"><span>01 — PRESENTACIÓN</span><span>DISPONIBLE PARA COLABORACIONES</span></div>
       </div>
       <div class="hero-feature">
-        <div class="feature-top"><span>/// SELECTED OUTPUT</span><span>VOL. 001</span></div>
+        <div class="feature-top"><span>/// Ultimo trabajo </span></div>
         <div class="feature-art" id="featured-art">
-          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
-          <div class="art-shape shape-one"></div><div class="art-shape shape-two"></div>
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-shape shape-one"></div>
+          <div class="art-shape shape-two"></div>
           <div class="art-cross">✳</div><span class="art-caption">FORM / COLOR / EXPERIMENT</span>
         </div>
-        <div class="feature-bottom"><div><strong id="featured-title">Estudio visual 001</strong><small id="featured-category">Proyecto destacado · Placeholder</small></div><a href="pages/projects/projects.html" aria-label="Ver proyectos">↗</a></div>
+        <div class="feature-bottom">
+          <div><strong id="featured-title">Estudio visual 001</strong><small id="featured-category">Proyecto destacado ·
+              Placeholder</small></div><a href="pages/projects/projects.html" aria-label="Ver proyectos">↗</a>
+        </div>
       </div>
-      <div class="hero-scroll">SCROLL TO EXPLORE <span>↓</span></div>
+      <div class="hero-scroll">Más trabajo debajo <span>↓</span></div>
     </section>
 
     <section class="section-shell work-section" id="trabajo">
-        <div class="section-heading"><div><p class="eyebrow">02 / MI TRABAJO</p><h2>Archivo de <span class="accent-text">trabajo.</span></h2></div><a class="text-link" href="pages/projects/projects.html">Ver todos los proyectos ↗</a></div>
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">02 / MI TRABAJO</p>
+          <h2>Archivo de <span class="accent-text">trabajo.</span></h2>
+        </div><a class="text-link" href="pages/projects/projects.html">Ver todos los proyectos ↗</a>
+      </div>
       <div class="project-grid" id="home-projects"></div>
     </section>
 
     <section class="section-shell collaborators-section" id="colaboraciones">
-      <div class="section-heading"><div><p class="eyebrow">03 / COLLABORATIONS</p><h2>He trabajado <span class="accent-text">en.</span></h2></div><p class="section-note">Personas, marcas y proyectos que forman parte del recorrido.</p></div>
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">03 / COLLABORACIONES</p>
+          <h2>He trabajado <span class="accent-text">en.</span></h2>
+        </div>
+        <p class="section-note">Personas, marcas y proyectos que forman parte del recorrido.</p>
+      </div>
       <div class="brand-grid" id="brand-grid"></div>
     </section>
 
     <section class="section-shell manifesto">
-      <p class="eyebrow">A NOTE ABOUT THE PRACTICE</p>
-      <p>Las disciplinas son herramientas. <span class="accent-text">La curiosidad es el punto de partida.</span></p>
+      <p class="eyebrow">Una pequeña nota</p>
+      <p>Las disciplinas son herramientas. <span class="accent-text">La curiosidad es el punto de partida para empezar a
+          aprender algo nuevo.</span></p>
       <a class="button button-ghost" href="pages/artists/artists.html">Escuchar mi universo musical ↗</a>
     </section>
   </main>
@@ -68,4 +88,5 @@
   <div id="contact-modal-root"></div>
   <div id="project-modal-root"></div>
 </body>
+
 </html>

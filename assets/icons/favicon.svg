@@ -1,1 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#171316"/><path d="M10 10h44v12H22v8h26v12H22v12H10z" fill="none" stroke="#ff2434" stroke-width="4"/></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Icono" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 357.41 756.12">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #c23742;
+        font-size: 695.6px;
+      }
+
+      .cls-1, .cls-2 {
+        font-family: MyriadPro-Regular, 'Myriad Pro';
+      }
+
+      .cls-2 {
+        fill: #851c25;
+        font-size: 613.8px;
+      }
+    </style>
+  </defs>
+  <text class="cls-2" transform="translate(0 554.42)"><tspan x="0" y="0">C</tspan></text>
+  <text class="cls-1" transform="translate(58.93 582.22) scale(.78 1)"><tspan x="0" y="0">K</tspan></text>
+</svg>

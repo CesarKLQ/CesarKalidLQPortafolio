@@ -6,7 +6,7 @@ export async function mountSharedUI() {
   const header = document.querySelector("#site-header");
   if (header) {
     header.className = "site-header";
-    header.innerHTML = `<div class="header-main"><a class="brand-lockup" href="/index.html"><span class="brand-symbol">✳</span> ARTIST_FILE</a><span class="header-status">INDEPENDENT CREATIVE PORTFOLIO</span></div><nav class="nav-tabs" aria-label="Navegación principal"><a href="/index.html#presentacion">Presentación</a><a href="/index.html#trabajo">Trabajo</a><a href="/index.html#colaboraciones">Trabajado en</a><a href="/pages/projects/projects.html">Nuevos proyectos</a><a href="/pages/artists/artists.html">Playlist / músicos</a><a href="/index.html#site-footer">Redes</a></nav>`;
+    header.innerHTML = `<div class="header-main"><a class="brand-lockup" href="/index.html"><span class="brand-symbol">✳</span> Cesar_Kalid </a><span class="header-status">PORTAFOLIO DE ARTE</span></div><nav class="nav-tabs" aria-label="Navegación principal"><a href="/index.html#presentacion">Presentación</a><a href="/index.html#trabajo">Trabajo</a><a href="/index.html#colaboraciones">Trabajado en</a><a href="/pages/projects/projects.html">Nuevos proyectos</a><a href="/pages/artists/artists.html">Playlist / músicos</a><a href="/index.html#site-footer">Redes</a></nav>`;
     const path = location.pathname;
     header.querySelectorAll(".nav-tabs a").forEach(a => {
       if (a.getAttribute("href") === path) a.classList.add("active");
@@ -15,7 +15,11 @@ export async function mountSharedUI() {
   const footer = document.querySelector("#site-footer");
   if (footer) {
     footer.className = "site-footer";
-    footer.innerHTML = `<div class="footer-about"><p class="eyebrow">END OF TRANSMISSION</p><div class="footer-title">Gracias por llegar<br>hasta aquí<span class="accent-text">.</span></div><p class="footer-copy">Este portafolio es un archivo en constante construcción. Para colaboraciones, proyectos o simplemente conversar, puedes encontrarme en estas plataformas.</p><small class="footer-copy">© 2026 · ARTIST_FILE · PORTAFOLIO DEMO</small></div><div><div class="footer-label">EXPLORE</div><div class="footer-links"><a href="/index.html#presentacion">Presentación</a><a href="/pages/projects/projects.html">Proyectos</a><a href="/pages/artists/artists.html">Músicos / playlist</a><a href="#" data-contact-open>Contacto</a></div></div><div><div class="footer-label">FIND ME ELSEWHERE</div><div class="social-links"><a class="social-icon" href="#" aria-label="Instagram">IG</a><a class="social-icon" href="#" aria-label="Behance">Be</a><a class="social-icon" href="#" aria-label="Newgrounds">NG</a><a class="social-icon" href="#" aria-label="Bandcamp">BC</a></div></div>`;
+    footer.innerHTML = `<div class="footer-about"><p class="eyebrow">FINAL DE LA TRANSMICION</p><div class="footer-title">Gracias por llegar<br>hasta aquí<span class="accent-text">.</span>
+    
+    </div><p class="footer-copy">Este portafolio es un archivo en constante construcción. Para colaboraciones, proyectos o simplemente conversar, puedes encontrarme en estas plataformas.</p><small class="footer-copy">© 2026 · Cesar_Kalid · PORTAFOLIO DEMO</small></div>
+    <div><div class="footer-label">EXPLORA</div><div class="footer-links"><a href="/index.html#presentacion">Presentación</a><a href="/pages/projects/projects.html">Proyectos</a><a href="/pages/artists/artists.html">Músicos / playlist</a><a href="#" data-contact-open>Contacto</a></div></div><div><div class="footer-label">
+    MIS REDES</div><div class="social-links"><a class="social-icon" href="https://www.linkedin.com/in/cesar-kalid-lopez-quiroz-3b2851326/" target="_blank" aria-label="Linkedin">in</a></div></div>`;
   }
   const player = document.querySelector("#music-player");
   if (player) {
@@ -30,6 +34,10 @@ export function dockPlayerAtFooter(player, footer) {
   const update = () => {
     const rect = footer.getBoundingClientRect();
     const playerHeight = player.offsetHeight || 70;
+    document.documentElement.style.setProperty(
+      "--music-player-height",
+      `${playerHeight}px`
+    );
     const docked = rect.top < window.innerHeight - playerHeight;
     player.classList.toggle("footer-docked", docked);
     if (docked) {
@@ -40,7 +48,9 @@ export function dockPlayerAtFooter(player, footer) {
   };
   window.addEventListener("scroll", update, { passive: true });
   window.addEventListener("resize", update);
-  new ResizeObserver(update).observe(document.body);
+  const observer = new ResizeObserver(update);
+  observer.observe(document.body);
+  observer.observe(player);
   window.addEventListener("portfolio:navigate", update);
   update();
 }
