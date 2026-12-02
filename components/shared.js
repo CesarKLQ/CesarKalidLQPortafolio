@@ -1,3 +1,4 @@
+import { mountContactModal } from "./contact/contact.js";
 import { getPlaylist } from "../services/musicService.js";
 import { initMusicPlayer } from "./music-player/music-player.js";
 
@@ -43,31 +44,4 @@ export function dockPlayerAtFooter(player, footer) {
   window.addEventListener("portfolio:navigate", update);
   update();
 }
-function mountContactModal() {
-  const root = document.querySelector("#contact-modal-root");
-  if (!root) return;
-  document.addEventListener("click", e => {
-    if (e.target.closest("[data-contact-open]")) {
-      e.preventDefault();
-      root.innerHTML = `<div class="modal-backdrop" data-modal-backdrop><section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="contact-title"><button class="modal-close" data-modal-close aria-label="Cerrar">×</button><p class="eyebrow">LET'S TALK / CONTACT</p><h2 id="contact-title">Iniciemos algo.</h2><p>Este formulario es una interfaz de demostración. Para recibir mensajes, conecta un servicio de formularios o un endpoint propio.</p><form id="contact-form"><div class="form-field"><label for="contact-name">NOMBRE</label><input id="contact-name" required autocomplete="name"></div><div class="form-field"><label for="contact-email">CORREO</label><input id="contact-email" type="email" required autocomplete="email"></div><div class="form-field"><label for="contact-subject">ASUNTO</label><input id="contact-subject" required></div><div class="form-field"><label for="contact-message">MENSAJE</label><textarea id="contact-message" required></textarea></div><p class="form-message" id="contact-status"></p><button class="button button-primary" type="submit">Preparar mensaje ↗</button></form></section></div>`;
-      root.querySelector("[data-modal-close]").focus();
-    }
-  });
-  root.addEventListener("click", e => {
-    if (e.target.matches("[data-modal-close]") || e.target.matches("[data-modal-backdrop]")) root.innerHTML = "";
-  });
-  document.addEventListener("keydown", e => { if (e.key === "Escape") root.innerHTML = ""; });
-  root.addEventListener("submit", e => {
-    if (e.target.id !== "contact-form") return;
-    e.preventDefault();
-    const values = Object.fromEntries(new FormData(e.target).entries());
-    const name = root.querySelector("#contact-name").value.trim();
-    const email = root.querySelector("#contact-email").value.trim();
-    const subject = root.querySelector("#contact-subject").value.trim();
-    const message = root.querySelector("#contact-message").value.trim();
-    if (!name || !email || !subject || !message) return;
-    const mailto = `mailto:contact@example.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`${message}\n\nDe: ${name} (${email})`)}`;
-    root.querySelector("#contact-status").textContent = "Se abrirá tu aplicación de correo. Sustituye contact@example.com por tu dirección real en shared.js.";
-    window.location.href = mailto;
-  });
-}
+

@@ -514,3 +514,18 @@ img.project-media {
     height: 42px;
     display: block;
 }
+
+/* Contacto Web3Forms */
+.contact-captcha {
+    margin: 14px 0;
+    max-width: 100%;
+}
+
+#contact-form button:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+#contact-status {
+    overflow-wrap: anywhere;
+}
