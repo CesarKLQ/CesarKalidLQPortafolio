@@ -179,6 +179,7 @@ h1 {
     max-width: 470px;
     font-size: 16px;
     line-height: 1.8;
+    
 }
 
 .hero-actions {
@@ -221,6 +222,7 @@ h1 {
 
 .hero-meta {
     display: flex;
+    flex-wrap: wrap;
     gap: 22px;
     margin-top: 55px;
     font-size: 9px;
@@ -570,4 +572,66 @@ h2 {
     .manifesto {
         padding-bottom: calc(var(--music-player-height, 140px) + 32px);
     }
+}
+
+.hero-meta h1 {
+    flex-basis: 100%;
+    margin-top: 16px;
+}
+
+.hero-profile {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+
+    gap: 24px;
+    align-items: center;
+
+    margin-top: 16px;
+}
+
+
+.hero-description h3 {
+    margin: 0;
+    line-height: 1.6;
+    overflow-wrap: break-word;
+}
+
+.hero-image-frame {
+    width: 100%;
+    min-width: 0;
+
+    aspect-ratio: 3 / 4;
+
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    border: 1px solid #ff2434;
+    background: #171316;
+}
+
+.hero-image-frame img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+@media (max-width: 760px) {
+
+    .hero-profile {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .hero-image-frame {
+        max-width: 280px;
+        margin-inline: auto;
+    }
+
 }

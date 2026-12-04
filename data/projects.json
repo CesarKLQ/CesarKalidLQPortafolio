@@ -6,7 +6,7 @@
     "description": "Exploracion de iluminacion",
     "year": 2026,
     "thumbnail": "https://auwxjdwemgbitqdlpwhe.supabase.co/storage/v1/object/public/Proyectos/Render6Calle.png",
-    "featured": true,
+    "featured": false,
     "url": "",
     "color": "linear-gradient(135deg,#39223b,#171b2d)"
   },
@@ -44,12 +44,12 @@
   },
   {
     "id": 5,
-    "title": "Arte echo para SwipeBlade",
+    "title": "Texturizado y modelado para SwipeBlade",
     "category": "Arte para videojuegos",
     "description": "Arte y modelado echo para SwipeBlade.",
     "year": 2026,
     "thumbnail": "https://auwxjdwemgbitqdlpwhe.supabase.co/storage/v1/object/public/Proyectos/SwipeBladeAssets.png",
-    "featured": false,
+    "featured": true,
     "url": "https://disdem.itch.io/swipeblade"
   }
 ]
